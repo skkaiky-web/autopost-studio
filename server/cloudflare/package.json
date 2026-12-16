@@ -1,0 +1,14 @@
+{
+  "name": "autopost-auth",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "wrangler": "4.147.0"
+  },
+  "dependencies": {
+    "lossless-json": "4.3.1"
+  }
+}
